@@ -30,7 +30,7 @@
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebPage","@id":"https://deborahburkeallen.github.io/recruiters.html#page","url":"https://deborahburkeallen.github.io/recruiters.html","name":"Recruiter Kit | Deborah M. Burke-Allen, RPh","description":"Sector resumes, skills with proof, and evidence-verified work samples.","inLanguage":"en-US","dateModified":"2026-11-16","about":{"@id":"https://deborahburkeallen.github.io/#person"},"isPartOf":{"@type":"WebSite","@id":"https://deborahburkeallen.github.io/#site","url":"https://deborahburkeallen.github.io/","name":"Deborah M. Burke-Allen, RPh"},"breadcrumb":{"@id":"https://deborahburkeallen.github.io/recruiters.html#breadcrumb"}},
+{"@type":"WebPage","@id":"https://deborahburkeallen.github.io/recruiters.html#page","url":"https://deborahburkeallen.github.io/recruiters.html","name":"Recruiter Kit | Deborah M. Burke-Allen, RPh","description":"Sector resumes, skills with proof, and evidence-verified work samples.","inLanguage":"en-US","dateModified":"2026-12-01","about":{"@id":"https://deborahburkeallen.github.io/#person"},"isPartOf":{"@type":"WebSite","@id":"https://deborahburkeallen.github.io/#site","url":"https://deborahburkeallen.github.io/","name":"Deborah M. Burke-Allen, RPh"},"breadcrumb":{"@id":"https://deborahburkeallen.github.io/recruiters.html#breadcrumb"}},
 {"@type":"BreadcrumbList","@id":"https://deborahburkeallen.github.io/recruiters.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://deborahburkeallen.github.io/"},{"@type":"ListItem","position":2,"name":"Recruiter Kit","item":"https://deborahburkeallen.github.io/recruiters.html"}]},
 {"@type":"Person","@id":"https://deborahburkeallen.github.io/#person","name":"Deborah M. Burke-Allen","honorificSuffix":"RPh","jobTitle":"Registered Pharmacist","url":"https://deborahburkeallen.github.io/","image":"https://deborahburkeallen.github.io/deb.jpg","address":{"@type":"PostalAddress","addressLocality":"Charlotte","addressRegion":"NC","addressCountry":"US"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Albany College of Pharmacy and Health Sciences"},"sameAs":["https://www.linkedin.com/in/integrativepediatricpharmacist/","https://github.com/DeborahBurkeAllen"]}
 ]}
@@ -123,7 +123,7 @@ h2{ scroll-margin-top:16px; font-family:"Newsreader",Georgia,serif; font-weight:
 .blurb{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
 .blurb p{ margin:0; font-size:15px; line-height:1.65; }
 .blurb .row{ display:flex; justify-content:flex-end; margin-top:14px; }
-.sectors{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+.sectors{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:14px; }
 .sector{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; }
 .sh{ display:flex; align-items:center; gap:10px; }
 .sh h3{ margin:0; font-size:16.5px; line-height:1.3; }
@@ -158,10 +158,10 @@ h2{ scroll-margin-top:16px; font-family:"Newsreader",Georgia,serif; font-weight:
 @media (min-width:640px){ .contact{ grid-template-columns:3fr 2fr; } }
 @media (max-width:400px){ #copysum,#copyfull{ width:auto; padding:0 14px; } #copysum .cl,#copyfull .cl{ display:inline; } }
 @media (prefers-reduced-motion: reduce){ .btn{ transition:none; } }
-.skills{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+.skills{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:14px; }
 .skills ul{ margin:0; padding-left:18px; color:var(--soft); font-size:14px; line-height:1.55; }
 .skills li{ margin:0 0 6px; text-wrap:pretty; }
-.skills li b{ color:var(--ink); font-weight:600; }
+.skills li b{ display:block; color:var(--ink); font-weight:600; }
 .chips{ display:flex; flex-wrap:wrap; gap:6px; }
 .chips span{ font-size:12.5px; font-weight:500; padding:4px 10px; border-radius:999px; background:var(--card); color:var(--ink); border:1px solid var(--line); }
 .chips .k{ background:transparent; border:none; font-weight:600; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--soft); padding:4px 4px 4px 0; width:100%; text-align:left; }
@@ -223,6 +223,7 @@ details.full summary::-webkit-details-marker{ display:none; }
 @media (max-width:359px){ .actions .fmt{ display:none; } .picklist .btn{ min-width:0; padding:0 10px; } }
 @media (max-width:640px){ .jump{ -webkit-mask-image:linear-gradient(90deg,#000 82%,transparent); mask-image:linear-gradient(90deg,#000 82%,transparent); scroll-snap-type:x proximity; scroll-padding-inline:16px; padding-right:40px; } .jump a{ scroll-snap-align:start; } }
 .lead a, .help a{ color:var(--ink, inherit); text-decoration:underline; text-underline-offset:2px; }
+.lead a:focus-visible,.help a:focus-visible,details.full summary:focus-visible{ outline:3px solid var(--focus); outline-offset:2px; border-radius:4px; }
 </style>
 </head>
 <body>
@@ -233,14 +234,14 @@ details.full summary::-webkit-details-marker{ display:none; }
     <img src="deb.jpg" width="76" height="76" alt="">
     <div><div class="eyebrow">Recruiter Kit</div><h1>Deborah M. <span style="white-space:nowrap">Burke-Allen</span>, RPh</h1></div>
   </div>
-  <p class="pos">I am a registered pharmacist whose work spans supplement science and claims review, clinical education, evidence review, and clinical AI.</p>
+  <p class="pos">I am a registered pharmacist whose specialty is the interconnected body. My focus is putting the research to work, pushing it forward, and using it to strengthen education and marketing across supplements, skin health, clinical content, pharmacy, and clinical AI.</p>
   <div class="actions">
     <a class="btn solid" href="mailto:bridgestowellness@icloud.com?subject=Opportunity%20for%20Deborah%20Burke-Allen">Email Deborah</a>
     <a class="btn line" href="Deborah-Burke-Allen-Resume.pdf" target="_blank" rel="noopener">General resume <span class="fmt">PDF</span></a>
     <a class="btn line" href="https://www.linkedin.com/in/integrativepediatricpharmacist/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
-  <p class="lead">Choose the <a href="#packets">sector</a> that matches your opening and download its resume. Each sector also has a Job Alignment Document and a full Candidate Packet, available on request.</p>
-  <p class="updated">Updated November 2026</p>
+  <p class="lead">Choose the <a href="#packets">sector</a> that matches your opening and download its tailored resume. Email me for the full Candidate Packet on any sector.</p>
+  <p class="updated">Updated December 2026</p>
   <nav class="jump" aria-label="On this page"><a href="#packets">Resumes</a><a href="#summary">Summary</a><a href="#skills">Skills</a><a href="#work-samples">Work samples</a><a href="#speaking">Speaking</a><a href="#contact">Contact</a></nav>
 
   <ul class="proof" aria-label="Career highlights">
@@ -261,11 +262,11 @@ details.full summary::-webkit-details-marker{ display:none; }
   </dl>
 
   <h2 id="packets">Resumes by sector</h2>
-  <p class="help">Each resume is tailored to its sector. On request, I can also send a Job Alignment Document, a <span class="nw">two-page</span> map of a role's typical requirements to my direct evidence (<a href="Deborah-M-Burke-Allen-Job-Alignment-Supplements-Nutrition-Diagnostics.pdf" target="_blank" rel="noopener">see a sample</a>). For supplement, <span class="nw">claims-review</span>, labeling, or <span class="nw">regulatory-support</span> roles, start with Supplements, Nutrition, and Diagnostics.</p>
+  <p class="help">Each resume is tailored to its sector. On request, I can also send a Job Alignment Document, a <span class="nw">two-page</span> map of a role's typical requirements to my direct evidence (<a href="Deborah-M-Burke-Allen-Job-Alignment-Supplements-Nutrition-Diagnostics.pdf" target="_blank" rel="noopener">see a sample</a>). For supplement, <span class="nw">claims-review</span>, or labeling roles, start with Supplements, Nutrition, and Diagnostics; for skin care and dermatology roles, start with Skin Health.</p>
   <div class="sectors packets">
     <article class="sector" id="supplements">
       <div class="sh"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 18a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 14h9"/></svg><h3>Supplements, Nutrition, and Diagnostics</h3></div>
-      <p>Supplement, nutrition, longevity, and diagnostics companies: claims and label review, scientific content, product, and practitioner education roles.</p>
+      <p>Claims and label review, scientific content, product strategy, and practitioner education roles at supplement, nutrition, longevity, and diagnostics companies.</p>
       <div class="tags"><span>Claims and Labeling</span><span>Scientific Content</span><span>Practitioner Education</span><span>Lab Integration</span></div>
       <div class="dl">
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Resume-Supplements-Nutrition-Diagnostics.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume <span class="fmt">PDF, 2 PAGES</span></a>
@@ -285,12 +286,13 @@ details.full summary::-webkit-details-marker{ display:none; }
     </article>
     <article class="sector" id="pharmacy">
       <div class="sh"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7z"/><path d="m7 10 7 7"/></svg><h3>Clinical and Dispensing Pharmacy</h3></div>
-      <p>Clinical, dispensing, and pharmacy leadership roles: <span class="nw">long-term</span> care, retail, outpatient, and specialty pharmacy.</p>
+      <p>Clinical, dispensing, and pharmacy leadership roles in <span class="nw">long-term</span> care, retail, outpatient, and specialty pharmacy.</p>
       <div class="tags"><span>Pharmacist in Charge</span><span>Medication Safety</span><span>Patient Counseling</span><span>Retail Pharmacy</span></div>
       <div class="dl">
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Resume-Clinical-Pharmacy.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume <span class="fmt">PDF, 2 PAGES</span></a>
         <div class="singles"><a href="#contact">Full Candidate Packet on request</a></div>
       </div>
+      <div class="samples"><span class="sl">Key experience</span><span class="kx">Opened the Stonecrest pharmacy</span><span class="kx">Staffing plans and workflows</span><span class="kx"><span class="nw">6-hour</span> pharmacist CE program</span></div>
     </article>
     <article class="sector" id="managed-care">
       <div class="sh"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>Managed Care and Pharmacy Benefits</h3></div>
@@ -300,7 +302,7 @@ details.full summary::-webkit-details-marker{ display:none; }
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Resume-Managed-Care-Pharmacy-Benefits.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume <span class="fmt">PDF, 2 PAGES</span></a>
         <div class="singles"><a href="#contact">Full Candidate Packet on request</a></div>
       </div>
-      <div class="samples"><span class="sl">Key experience</span><span class="kx"><span class="nw">Pharmacy-side</span> prior authorizations</span><span class="kx">Commercial and Medicaid rejections</span><span class="kx">Formulary alternatives</span></div>
+      <div class="samples"><span class="sl">Key experience</span><span class="kx">Pharmacy and clinic prior auths</span><span class="kx">Commercial and Medicaid rejections</span><span class="kx">Formulary alternatives</span></div>
     </article>
     <article class="sector" id="clinical-ai">
       <div class="sh"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg><h3>Clinical AI and Pharmacy Informatics</h3></div>
@@ -310,33 +312,33 @@ details.full summary::-webkit-details-marker{ display:none; }
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Resume-Clinical-AI-Informatics.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume <span class="fmt">PDF, 2 PAGES</span></a>
         <div class="singles"><a href="#contact">Full Candidate Packet on request</a></div>
       </div>
-      <div class="samples"><span class="sl">Key experience</span><span class="kx">AI output evaluation</span><span class="kx">Evaluation rubrics</span><span class="kx">Specification writing</span><span class="kx">Lab dashboard prototype</span></div>
+      <div class="samples"><span class="sl">Key experience</span><span class="kx">Evaluation rubrics</span><span class="kx">Specification writing</span><span class="kx">Lab dashboard prototype</span></div>
     </article>
     <article class="sector" id="skin-health">
       <div class="sh"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 3-6.8 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg><h3>Skin Health, Dermatology, and Consumer Health</h3></div>
-      <p>Skin care, dermatology, and consumer health roles in medical and professional education, scientific communications, claims review, and consumer education, supporting the integrity of the skin barrier for all ages.</p>
+      <p>Medical and professional education, scientific communications, claims review, and consumer education roles at skin care, dermatology, and consumer health companies. My specialty is supporting the integrity of the skin barrier for all ages.</p>
       <div class="tags"><span>Skin Barrier Health</span><span>Medical Education</span><span>Claims Review</span><span>Consumer Education</span></div>
       <div class="dl">
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Resume-Skin-Health-Consumer-Health.pdf" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume <span class="fmt">PDF, 2 PAGES</span></a>
         <div class="singles"><a href="#contact">Full Candidate Packet on request</a></div>
       </div>
-      <div class="samples"><span class="sl">Key experience</span><span class="kx">Eczema care approach</span><span class="kx">Skin barrier science teaching</span><span class="kx">Label and claims review</span></div>
+      <div class="samples"><span class="sl">Key experience</span><span class="kx">Eczema care approach</span><span class="kx">Skin barrier science teaching</span><span class="kx">Eczema jump start guide</span></div>
     </article>
     <article class="sector general">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Not sure which sector?</h3>
-      <p>The <span class="nw">two-page</span> general resume covers every area. It suits roles that span several sectors and works well as a first introduction.</p>
+      <p>The <span class="nw">two-page</span> general resume suits roles that span several sectors and works well as a first introduction.</p>
       <ul><li>Supplement claims and the <span class="nw">private-label</span> line</li><li>Clinical content and practitioner education</li><li>15 years of <span class="nw">high-volume</span> pharmacy practice</li><li>EHR and platform implementation</li></ul>
       <div class="dl"><a class="btn line wide-btn" href="Deborah-Burke-Allen-Resume.pdf" target="_blank" rel="noopener">General resume <span class="fmt">PDF, 2 PAGES</span></a></div>
     </article>
   </div>
-  <p class="note">Every resume is tested for ATS readability: selectable text, standard headings, and the name on the first line.</p>
+  <p class="note">Every resume is tested for ATS readability, with selectable text, standard headings, and my name on the first line.</p>
 
   <h2 id="summary"><span class="nw">Copy-ready</span> summary</h2>
   <div class="blurb">
-    <p id="sum">Deborah M. <span class="nw">Burke-Allen</span>, RPh (NC #14013, issued under Deborah M. Allen), is a registered pharmacist with 25+ years in pharmacy and healthcare. For a decade at an integrative medical practice, she built the clinical education and systems and led the migration to Elation EHR. She also led development and scaling of the practice's <span class="nw">private-label</span> supplement line: 25 formulations, about $360,000 a year, from formula selection and sourcing to final label approval. Earlier, she spent 15 years in <span class="nw">high-volume</span> pharmacy practice at Target. She is based in Charlotte, NC, and is seeking a <span class="nw">full-time</span> remote or hybrid role.</p>
+    <p id="sum">Deborah M. <span class="nw">Burke-Allen</span>, RPh (NC #14013, issued under Deborah M. Allen), is a registered pharmacist with 25+ years in pharmacy and healthcare. For a decade at an integrative medical practice, she built the clinical education and systems and led the migration to Elation EHR. She also led development and scaling of the practice's <span class="nw">private-label</span> supplement line of 25 formulations, generating about $360,000 a year, from formula selection and sourcing to final label approval. Earlier, she spent 15 years in <span class="nw">high-volume</span> pharmacy practice at Target. She is based in Charlotte, NC, and is seeking a <span class="nw">full-time</span> remote or hybrid role.</p>
     <div class="row"><button class="copy" id="copysum" type="button" aria-label="Copy short summary"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cl">Copy short summary</span></button></div>
-    <details class="full"><summary>Show the full summary (about 260 words)</summary>
-      <p id="sumfull">Deborah M. <span class="nw">Burke-Allen</span>, RPh, is a registered pharmacist (NC #14013, issued under Deborah M. Allen) with 25+ years in pharmacy and healthcare. Her expertise is the interconnected body: how the gut, immune, nervous, endocrine, and metabolic systems influence one another, and how medications, nutrition, and supplements act across them. For a decade at an integrative medical practice, she built the clinical education and systems and mentored MDs, DOs, and NPs. Her clinical work included reviewing complex medication and supplement regimens and integrating functional and conventional labs into one clinical picture. She also led development and scaling of the practice's <span class="nw">private-label</span> supplement line: 25 formulations, about $360,000 a year, from formula selection and sourcing to final label approval. On the platform side, she led the evaluation and migration from HelloHealth to Elation EHR and championed early adoption of Hint Health for membership billing. At Transformation Enzyme, she delivered national training for healthcare professionals, built education around recurring clinician knowledge gaps, and explained California Proposition 65 to practitioners. Earlier, she spent 15 years in <span class="nw">high-volume</span> pharmacy practice at Target. There, she opened a new store's pharmacy as its Pharmacy Manager, taught a <span class="nw">continuing-education</span> program across the Carolinas, and later served as pharmacist in charge on <span class="nw">manager-off</span> shifts. At Target and at the practice, she resolved prior authorizations and commercial and Medicaid claim rejections with prescribers and patients. She verifies every claim against its primary source. Based in Charlotte, NC, she is seeking a <span class="nw">full-time</span> remote or hybrid role and is open to <span class="nw">contract-to-hire</span>.</p>
+    <details class="full"><summary>Show the full summary (about 300 words)</summary>
+      <p id="sumfull">Deborah M. <span class="nw">Burke-Allen</span>, RPh, is a registered pharmacist (NC #14013, issued under Deborah M. Allen) with 25+ years in pharmacy and healthcare. She specializes in the interconnected body, the way the gut, immune, nervous, endocrine, and metabolic systems influence one another and the way medications, nutrition, and supplements act across them. For a decade at an integrative medical practice, she built the clinical education and systems and mentored MDs, DOs, and NPs. Her clinical work included reviewing complex medication and supplement regimens and integrating functional and conventional labs into one clinical picture. She also led development and scaling of the practice's <span class="nw">private-label</span> supplement line of 25 formulations, generating about $360,000 a year, from formula selection and sourcing to final label approval, and she wrote product pages, email campaigns, and B2B practitioner content for the line. Eczema was one of the practice's biggest clinical areas, and she built its care approach, from <span class="nw">flare-trigger</span> investigation with parents to foundational support plans. On the platform side, she led the evaluation and migration from HelloHealth to Elation EHR and championed early adoption of Hint Health for membership billing. At Transformation Enzyme, she delivered national training for healthcare professionals, built education around recurring clinician knowledge gaps, and explained California Proposition 65 to practitioners. Earlier, she spent 15 years in <span class="nw">high-volume</span> pharmacy practice at Target. There, she opened a new store's pharmacy as its Pharmacy Manager, built staffing plans, systems, and workflows, taught a <span class="nw">continuing-education</span> program across the Carolinas, and later served as pharmacist in charge on <span class="nw">manager-off</span> shifts. She resolved prior authorizations and claim rejections from the dispensing pharmacy at Target and from the prescriber's office at the practice. She verifies every claim against its primary source. Based in Charlotte, NC, she is seeking a <span class="nw">full-time</span> remote or hybrid role and is open to <span class="nw">contract-to-hire</span>.</p>
       <div class="row"><button class="copy" id="copyfull" type="button" aria-label="Copy full summary"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="cl">Copy full summary</span></button></div>
     </details>
   </div>
@@ -347,44 +349,44 @@ details.full summary::-webkit-details-marker{ display:none; }
   <div class="skills sectors">
     <article class="sector">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Supplement Product, Quality, and Claims</h3>
-      <ul><li><b>Product leadership:</b> led development and scaling of a <span class="nw">private-label</span> supplement line of 25 formulations, about $360,000 a year, from formula selection and sourcing to Supplement Facts, DSHEA structure/function claims, and final label approval.</li><li><b>COA and lot records:</b> worked with 3 manufacturers, reviewed their batch Certificates of Analysis and stability data, and kept lot records with expiration dates.</li><li><b><span class="nw">Evidence-led</span> portfolio:</b> recommended against a switch the research did not support and documented a reformulation's likely efficacy loss, prompting the manufacturer to restore the original formula.</li></ul>
-      <details class="full"><summary>Show 3 more</summary>
-        <ul><li><b>Formula vetting:</b> selected and vetted manufacturers' existing formulations for minimal excipients, absorbability, and purity.</li><li><b>Supply continuity:</b> identified and vetted alternate sources, comparing specifications and Certificates of Analysis, during a <span class="nw">six-month</span> backorder of the practice's top probiotic.</li><li><b>Adverse event intake:</b> took adverse event reports from families, reported each to the manufacturer, and checked whether the reaction was common or unusual.</li></ul>
+      <ul><li><b>Product leadership</b> Led development and scaling of a <span class="nw">private-label</span> supplement line of 25 formulations, about $360,000 a year, from formula selection and sourcing to Supplement Facts, DSHEA structure/function claims, and final label approval.</li><li><b>COA and lot records</b> Worked with 3 manufacturers, reviewed their batch Certificates of Analysis and stability data, and kept lot records with expiration dates.</li><li><b><span class="nw">Evidence-led</span> portfolio</b> Recommended against a switch the research did not support and documented a reformulation's likely efficacy loss, prompting the manufacturer to restore the original formula.</li></ul>
+      <details class="full"><summary>Show 4 more</summary>
+        <ul><li><b>Formula vetting</b> Selected and vetted manufacturers' existing formulations for minimal excipients, absorbability, and purity.</li><li><b>Supply continuity</b> Identified and vetted alternate sources, comparing specifications and Certificates of Analysis, during a <span class="nw">six-month</span> backorder of the practice's top probiotic.</li><li><b>Adverse event intake</b> Took adverse event reports from families, reported each to the manufacturer, and checked whether the reaction was common or unusual.</li><li><b>Product pages and campaigns</b> Wrote product pages, email campaigns, and B2B practitioner content for the line. After my departure, the practice reused one campaign email I designed and wrote because of its results.</li></ul>
       </details>
     </article>
     <article class="sector">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Clinical Evidence and Knowledge</h3>
-      <ul><li><b>Evidence grading:</b> every claim rated established, plausible, or speculative, and traced to a verified primary source.</li><li><b>Literature synthesis:</b> researched complex cases in PubMed, with UpToDate for clinical context; for a <span class="nw">co-managed</span> pediatric case, presented staged plans with full citations to the physician and family.</li><li><b>Lab integration and translation:</b> <span class="nw">GI-MAP</span>, Doctor's Data, and Genova stool analyses, organic acids, and conventional labs read against optimal ranges as one clinical picture.</li></ul>
+      <ul><li><b>Evidence grading</b> Rates every claim as established, plausible, or speculative and traces it to a verified primary source.</li><li><b>Literature synthesis</b> Researched complex cases in PubMed, with UpToDate for clinical context; for a <span class="nw">co-managed</span> pediatric case, presented staged plans with full citations to the physician and family.</li><li><b>Lab integration and translation</b> Integrated <span class="nw">GI-MAP</span>, Doctor's Data, and Genova stool analyses, organic acids, and conventional labs, read against optimal ranges, into one clinical picture. Labs are read as patterns, not one marker; addressing inflammatory drivers and unburdening the body in all ways can optimize labs.</li></ul>
       <details class="full"><summary>Show 4 more</summary>
-        <ul><li><b>Medication expertise:</b> prescription review for safety, interactions, and appropriateness, plus <span class="nw">drug-nutrient</span> and <span class="nw">drug-supplement</span> interactions.</li><li><b>Nutrigenomics:</b> trained in genetic SNPs and epigenetics with Seeking Health (2017 to 2018) and presented StrateGene SNP reports.</li><li><b>Complex cases:</b> helped build treatment plans for complex pediatric cases with outside medical teams and specialists, including Duke, Children's Hospital of Philadelphia, and Cincinnati Children's.</li><li><b>Public health:</b> reported Lyme disease and other reportable infections to the health department when lab results detected them.</li></ul>
+        <ul><li><b>Medication expertise</b> Reviewed prescriptions for safety, interactions, and appropriateness, including <span class="nw">drug-nutrient</span> and <span class="nw">drug-supplement</span> interactions.</li><li><b>Nutrigenomics</b> Trained in genetic SNPs and epigenetics with Seeking Health (2017 to 2018) and presented StrateGene SNP reports.</li><li><b>Complex cases</b> Helped build treatment plans for complex pediatric cases and worked with outside medical teams and specialists, including Duke, Children's Hospital of Philadelphia (CHOP), and Cincinnati Children's.</li><li><b>Public health</b> Reported Lyme disease, its <span class="nw">co-infections</span>, and other reportable conditions to the health department when lab results detected them.</li></ul>
       </details>
     </article>
     <article class="sector">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Clinical Content and Education</h3>
-      <ul><li><b>Education systems:</b> built the practice's public-, practitioner-, and <span class="nw">patient-facing</span> education, protocol guides, and <span class="nw">decision-support</span> resources.</li><li><b>Teaching and mentorship:</b> taught weekly family roundtables and led three <span class="nw">twice-monthly</span> mentorship cohorts for MDs, DOs, and NPs.</li><li><b><span class="nw">Needs-based</span> training:</b> converted families' repeated questions into standardized onboarding; at Transformation Enzyme, built national HCP training around recurring clinician knowledge gaps.</li></ul>
-      <details class="full"><summary>Show 2 more</summary>
-        <ul><li><b>Product education:</b> created product information sheets and visuals, plus <span class="nw">co-branded</span> sheets and staff training for a partner office.</li><li><b>Writing and community:</b> wrote blog posts and a LinkedIn article; answered questions in a private Slack community and on social media.</li></ul>
+      <ul><li><b>Education systems</b> Built the practice's public-, practitioner-, and <span class="nw">patient-facing</span> education, protocol guides, and <span class="nw">decision-support</span> resources.</li><li><b>Teaching and mentorship</b> Taught weekly family roundtables and led three <span class="nw">twice-monthly</span> mentorship cohorts for MDs, DOs, and NPs.</li><li><b><span class="nw">Needs-based</span> training</b> Converted families' repeated questions into standardized onboarding; at Transformation Enzyme, built national HCP training around recurring clinician knowledge gaps.</li></ul>
+      <details class="full"><summary>Show 3 more</summary>
+        <ul><li><b>Product education</b> Created product information sheets and visuals, plus <span class="nw">co-branded</span> sheets and staff training for a partner office.</li><li><b>Writing and community</b> Wrote blog posts and a LinkedIn article; answered questions in a private Slack community and on social media.</li><li><b>Skin education</b> Wrote an eczema jump start guide for parents and practitioners and taught <span style="white-space:nowrap">Staphylococcus aureus</span> and delta toxin science to the clinician cohorts.</li></ul>
       </details>
     </article>
     <article class="sector">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Healthcare Technology and Platforms</h3>
-      <ul><li><b>EHR migration:</b> led the migration from HelloHealth to Elation, including evaluation, selection, account setup, a pilot run, <span class="nw">scheduling-team</span> training, and clinical templates.</li><li><b>Requirements and integration:</b> brought practice needs to Elation's technical team and coordinated outside lab and clinical data into the record.</li><li><b>Virtual care readiness:</b> <span class="nw">co-designed</span> the membership enrollment, Zoom orientation, and structured intake (2016 onward) that enabled a rapid move to virtual care during <span class="nw">COVID-19</span>.</li></ul>
+      <ul><li><b>EHR migration</b> Led the migration from HelloHealth to Elation, including evaluation, selection, account setup, a pilot run, <span class="nw">scheduling-team</span> training, and clinical templates.</li><li><b>Requirements and integration</b> Brought practice needs to Elation's technical team and coordinated outside lab and clinical data into the record.</li><li><b>Virtual care readiness</b> <span class="nw">Co-designed</span> the membership enrollment, Zoom orientation, and structured intake (2016 onward) that enabled a rapid move to virtual care during <span class="nw">COVID-19</span>.</li></ul>
       <details class="full"><summary>Show 2 more</summary>
-        <ul><li><b>Hint Health:</b> championed early adoption, set up membership billing and supplement credits, and built the product catalog with storage and handling guidance at the point of use.</li><li><b>Informed adoption:</b> paired automation with education after judging which tools helped and which created extra work when families were not informed.</li></ul>
+        <ul><li><b>Hint Health</b> Championed early adoption, set up membership billing and supplement credits, and managed an in-office inventory of about 120 supplement items with storage directions and <span class="nw">discard-after-opening</span> dates for parents.</li><li><b>Informed adoption</b> Paired automation with education after judging which tools helped and which created extra work when families were not informed.</li></ul>
       </details>
     </article>
     <article class="sector">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Clinical AI and Evaluation</h3>
-      <ul><li><b>Output evaluation:</b> catches errors, omissions, and overstated claims in AI output, checking each against the primary literature.</li><li><b>Evaluation rubrics:</b> writes reusable rubrics with explicit pass and fail criteria for accuracy and readability.</li><li><b>Clinical data tool:</b> prototyped a lab dashboard that turns lab PDFs into trend data for practitioner review before any change.</li></ul>
+      <ul><li><b>Output evaluation</b> Catches errors, omissions, and overstated claims in AI output, checking each against the primary literature.</li><li><b>Evaluation rubrics</b> Writes reusable rubrics with explicit pass and fail criteria for accuracy and readability.</li><li><b>Clinical data tool</b> Began at the practice by interlinking lab data in Excel, then prototyped a lab dashboard that turns lab PDFs into trend data for practitioner review before any change.</li></ul>
       <details class="full"><summary>Show 2 more</summary>
-        <ul><li><b>Specifications:</b> writes the specifications AI coding tools build from, then tests every build before use.</li><li><b>Verified research:</b> uses modern research tools and verifies every citation against the primary paper.</li></ul>
+        <ul><li><b>Specifications</b> Writes the specifications that AI coding tools follow, then tests every build before use.</li><li><b>Verified research</b> Uses modern research tools and verifies every citation against the primary paper.</li></ul>
       </details>
     </article>
     <article class="sector">
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Leadership and Operations</h3>
-      <ul><li><b>Pharmacy launch:</b> opened the Stonecrest Target pharmacy as Supervising Pharmacist (Pharmacy Manager), 1998 to 2000, and led its Y2K readiness.</li><li><b>Pharmacist in charge:</b> directed technicians, workflow, staffing, and inventory on <span class="nw">manager-off</span> shifts.</li><li><b>Coverage barriers:</b> resolved prior authorizations and commercial and Medicaid claim rejections from the pharmacy side, reviewing formulary alternatives with prescribers.</li></ul>
-      <details class="full"><summary>Show 2 more</summary>
-        <ul><li><b>CE trainer:</b> earned certification to teach <span class="nw">patient-counseling</span> best practices and delivered a <span class="nw">6-hour</span> CE program to pharmacists across Carolinas districts.</li><li><b>Practice operations:</b> served as the practice's escalation point for clinical and operations questions from staff, the health coach, and schedulers.</li></ul>
+      <ul><li><b>Pharmacy launch</b> Opened the Stonecrest Target pharmacy as Supervising Pharmacist (Pharmacy Manager), 1998 to 2000, and led its Y2K readiness.</li><li><b>Pharmacist in charge</b> Directed technicians, workflow, staffing, and inventory on <span class="nw">manager-off</span> shifts.</li><li><b>Coverage barriers</b> Resolved prior authorizations and commercial and Medicaid claim rejections from the pharmacy side, reviewing formulary alternatives with prescribers.</li></ul>
+      <details class="full"><summary>Show 4 more</summary>
+        <ul><li><b>Systems and standards</b> As Supervising Pharmacist and later pharmacist in charge, built staffing plans, systems, and workflows, and upheld Target's service standards, refining them where the whole organization could benefit.</li><li><b>Delegation</b> Hired a lead pharmacy technician and delegated scheduling, reviewing and approving every schedule.</li><li><b>CE trainer</b> Earned certification to teach <span class="nw">patient-counseling</span> best practices and delivered a <span class="nw">6-hour</span> CE program to pharmacists across Carolinas districts.</li><li><b>Practice operations</b> Served as the practice's escalation point for clinical and operations questions from staff, the health coach, and schedulers.</li></ul>
       </details>
     </article>
   </div>
@@ -394,13 +396,13 @@ details.full summary::-webkit-details-marker{ display:none; }
   </div>
 
   <h2 id="work-samples">Work samples</h2>
-  <p class="lead" style="margin-top:0">These samples include 2026 claims reviews of my own product sheets and an evidence explainer. Every clinical claim is cited and verified in PubMed.</p>
+  <p class="lead" style="margin-top:0">I would rather show you how I reason than ask you to take it on faith. These samples include 2026 claims reviews of my own product sheets and an evidence explainer. Every clinical claim is cited and verified in PubMed. My <span class="nw">nine-part</span> family roundtable series of education decks is available on request.</p>
   <div class="subh">Claims and evidence reviews</div>
   <div class="sectors claims">
     <article class="sector">
       <a class="thumb doc" href="Deborah-M-Burke-Allen-Claims-Review-Omega-3-Fish-Oil.pdf" target="_blank" rel="noopener"><img src="thumb-claims-omega3.jpg" loading="lazy" decoding="async" width="480" height="622" alt="First page of the omega-3 fish oil claims review work sample"></a>
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Claims Review: <span class="nw">Omega-3</span> Fish Oil</h3>
-      <p>A product sheet held to DSHEA structure/function limits: each claim kept, rewritten, or removed, with <span class="nw">PubMed-verified</span> reasons. Of 13 claims, I removed 4, rewrote 6, and kept 3.</p>
+      <p>I held my own product sheet to DSHEA structure/function limits and gave each claim a <span class="nw">PubMed-verified</span> reason to stay, change, or go. Of 13 claims, I removed 4, rewrote 6, and kept 3.</p>
       <div class="dl">
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Claims-Review-Omega-3-Fish-Oil.pdf" target="_blank" rel="noopener">View PDF <span class="fmt">2 PAGES</span></a>
       </div>
@@ -408,7 +410,8 @@ details.full summary::-webkit-details-marker{ display:none; }
     <article class="sector">
       <a class="thumb doc" href="Deborah-M-Burke-Allen-Claims-Review-Probiotic-Strain.pdf" target="_blank" rel="noopener"><img src="thumb-claims-299v.jpg" loading="lazy" decoding="async" width="480" height="622" alt="First page of the single-strain probiotic claims review work sample"></a>
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">Claims Review: <span class="nw">Single-Strain</span> Probiotic</h3>
-      <p>This <span class="nw">strain-specific</span> evidence review shows an <span style="white-space:nowrap">L. plantarum</span> 299v product sheet before and after revision. Of 16 claims, I removed 7, rewrote 8, and kept 1.</p>
+      <p class="tagline">Evidence is <span class="nw">strain-specific</span>, so I substantiate the exact strain on the label, never the species.</p>
+      <p>This evidence review shows an <span style="white-space:nowrap">L. plantarum</span> 299v product sheet before and after revision. Of 16 claims, I removed 7, rewrote 8, and kept 1.</p>
       <div class="dl">
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Claims-Review-Probiotic-Strain.pdf" target="_blank" rel="noopener">View PDF <span class="fmt">2 PAGES</span></a>
       </div>
@@ -416,7 +419,7 @@ details.full summary::-webkit-details-marker{ display:none; }
     <article class="sector">
       <a class="thumb doc" href="Deborah-M-Burke-Allen-Omega-3-Explainer-and-Claim-Red-Flags.pdf" target="_blank" rel="noopener"><img src="thumb-omega3-explainer.jpg" loading="lazy" decoding="async" width="480" height="622" alt="First page of the omega-3 explainer and claim red flags work sample"></a>
       <h3 style="margin:0;font-size:16.5px;line-height:1.3"><span class="nw">Omega-3</span> Explainer and Claim Red Flags</h3>
-      <p>Mechanisms, absorption, and what the trials show, plus the supplement phrases that outrun the evidence.</p>
+      <p>This <span class="nw">brand-neutral</span> explainer covers mechanisms, absorption, and what the trials show, plus the supplement phrases that outrun the evidence.</p>
       <div class="dl">
         <a class="btn solid wide-btn" href="Deborah-M-Burke-Allen-Omega-3-Explainer-and-Claim-Red-Flags.pdf" target="_blank" rel="noopener">View PDF <span class="fmt">2 PAGES</span></a>
       </div>
@@ -427,7 +430,7 @@ details.full summary::-webkit-details-marker{ display:none; }
     <article class="sector">
       <div class="eyebrow">Signature topic</div>
       <h3 style="margin:0;font-size:16.5px;line-height:1.3">The Interconnected Body</h3>
-      <p class="tagline">Health is written in biochemistry.</p>
+      <p class="tagline">Health is written in biochemistry. When the body is nourished at the cellular level, its systems communicate in synergy, and that is where health and healing reside. I translate that science into guidance people trust and choices they make every day.</p>
       <p>This talk explains how the gut, immune, nervous, endocrine, and metabolic systems influence one another, and how nutrition, medications, and supplements act across them all.</p>
     </article>
     <article class="sector">
@@ -440,6 +443,7 @@ details.full summary::-webkit-details-marker{ display:none; }
   <p class="note">I have also presented at the AHEC Gerontology Conference (2019), the Transformation Enzyme Therapy Conference (2019), and the Evolution of Medicine Functional Forum (2018). I am available for conference, webinar, and <span class="nw">clinician-education</span> engagements.</p>
 
   <h2 id="contact">Contact</h2>
+  <p class="lead" style="margin:0 0 14px">Email is the fastest way to reach me. I am glad to send any sector's Candidate Packet or Job Alignment Document, or to talk through how my experience fits your opening.</p>
   <div class="contact">
     <div class="mail">
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
